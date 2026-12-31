@@ -1,6 +1,6 @@
 cask "clashbar" do
-  version "0.2.2"
-  sha256 "c32dbd8999e418a43b567f5b8be8e2f445a5fc2fcf7b2f161fea4e3a237170ac"
+  version "0.2.3"
+  sha256 "93605277e5b0dfe52125f5b435e84310b37f064c07de5e05aa9c7fa40213850f"
 
   url "https://github.com/fangxuanxin/ClashBar/releases/download/v#{version}/ClashBar.zip"
   name "ClashBar"
@@ -22,10 +22,4 @@ cask "clashbar" do
     "~/Library/Application Support/ClashBar",
     "~/Library/Preferences/org.clashbar.ClashBar.plist",
   ]
-
-  caveats <<~EOS
-    ClashBar is not notarized yet. If macOS blocks the first launch, open
-    System Settings → Privacy & Security and click "Open Anyway", or run:
-      xattr -dr com.apple.quarantine #{appdir}/ClashBar.app
-  EOS
 end
